@@ -3,7 +3,7 @@
 
 package:
   name: r-vitae
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 6f0370884f4447ef58bf237b4a3213aead8e74a58ade4eb10405034fffe8c32a
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
